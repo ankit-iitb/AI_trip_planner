@@ -39,32 +39,7 @@ Robust Error Handling: Graceful fallbacks and comprehensive error management
 Prerequisites
 Python 3.10+
 
-API Keys for external services (see Environment Setup)
 
-Quick Start with UV:->
-# Install UV package manager
-pip install uv
-
-# Clone repository
-git clone https://github.com/yourusername/ai-travel-planner.git
-cd ai-travel-planner
-
-# Create virtual environment
-uv venv env --python cpython-3.10.18
-
-# Activate environment (Windows)
-env\Scripts\activate.bat
-# Or Linux/Mac
-source env/bin/activate
-
-# Install dependencies
-uv add pandas fastapi uvicorn streamlit langchain-groq langgraph python-dotenv requests
-
-# Traditional Installation
-
-git clone https://github.com/yourusername/ai-travel-planner.git
-cd ai-travel-planner
-pip install -r requirements.txt
 
 
 Required API Keys
